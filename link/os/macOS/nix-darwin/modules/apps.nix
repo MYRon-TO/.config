@@ -87,6 +87,8 @@
 
       "kitty"
 
+      "kde-connect"
+
       "orbstack"
 
       "squirrel-app"
