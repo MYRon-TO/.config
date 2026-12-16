@@ -1,5 +1,5 @@
 {
-  "lastChangelogVersion": "1.8.0",
+  "lastChangelogVersion": "1.10.0",
   "defaultProvider": "openai-codex",
   "defaultModel": "gpt-6.3-astra",
   "defaultThinkingLevel": "low",
@@ -81,7 +81,6 @@
     "telegram": {
       "enabled": true,
       "chatId": "5732158113",
-      "token": "REMOVED_TOKEN",
       "delay": "45s",
       "includePrompt": true,
       "includeToolErrors": true,
